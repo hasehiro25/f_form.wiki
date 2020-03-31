@@ -28,6 +28,8 @@
 そのトークンとシークレットキーをクエリとしてrecaptchaのAPIにリクエストを送信すると trueかfalseがapiから返され、
 スパム対策が通った有効なトークンかどうかを判断します。
 
+<img src="https://i.gyazo.com/0ce38360545c4848b3d51bc292ae81d5.png" width="500">
+
 ### メモ
 https://developers.google.com/recaptcha/docs/display
 https://developers.google.com/recaptcha/docs/verify
