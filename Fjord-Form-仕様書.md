@@ -45,7 +45,7 @@ Google forms みたいにユーザーが自分のフォームを作れる一方�
 <img src="https://i.gyazo.com/482a3c29b6e601c764182b1ff05e4fa9.png" width="600px">
 
 ## 技術仕様
-- Rails
-- Postgresql
-- 本番環境未定
+- Rails 6
+- DB: Postgresql
 - スパム対策: recaptcha
+- 本番環境: 未定
